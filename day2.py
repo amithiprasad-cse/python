@@ -68,3 +68,23 @@
 #to save response use varb
 
 #print(f"how are you your age is {age}")
+
+# operators
+# +,-,*,/,//,%,**
+
+# print (a+b)
+# print (b-a)
+# print (a*b)
+
+# print (13.2*5)
+# print (int(30/6))
+# basic div will give you ans in float
+
+# print (20//5)
+# this will  automatically change your datatype to integer
+
+# % -> this operator will give you remainder
+# print (26%5) = 1
+
+# print (12**2)= 144
+# ** -> this operator is used for power caclulations
